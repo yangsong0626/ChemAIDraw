@@ -1,0 +1,29 @@
+{
+  "name": "chemaidraw",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@rdkit/rdkit": "^2025.3.4-1.0.0",
+    "ketcher-core": "^2.26.0",
+    "ketcher-react": "^2.26.0",
+    "ketcher-standalone": "^2.26.0",
+    "next": "^14.2.29",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "@types/react": "^18.3.22",
+    "@types/react-dom": "^18.3.7",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.29",
+    "copy-webpack-plugin": "^12.0.2",
+    "typescript": "^5.8.3"
+  }
+}
